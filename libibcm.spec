@@ -1,6 +1,6 @@
 Name: libibcm
 Version: 1.0.5
-Release: 9%{?dist}
+Release: 10%{?dist}
 Summary: Userspace InfiniBand Connection Manager
 
 License: GPLv2 or BSD
